@@ -29,6 +29,11 @@ author_profile: true
   <li>National Council on Measurement in Education (NCME) – Proposal Reviewer (2022–Present)</li>
 </ul>
 
+## Invited Instructional Module
+<ul>
+  <li>NCME Instructional Topics in Educational Measurement Series (ITEMS): Identifying multidimensionality in assessments (in development, 2026–Present)</li>
+</ul>
+
 ## Conference Roles
 <ul>
   <li>Session Chair – NCME (2022–Present)</li>
@@ -38,6 +43,7 @@ author_profile: true
 <ul>
   <li>National Council on Measurement in Education (2022–Present)</li>
   <li>American Educational Research Association, Division D (2022–Present)</li>
+  <li>Psychometric Society (2025–Present)</li>
 </ul>
 
 ## Awards and Honors

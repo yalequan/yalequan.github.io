@@ -123,6 +123,20 @@ author_profile: true
 
 ## Peer-Reviewed Conference Presentations
 
+### 2027 (Upcoming)
+
+<p class="apa-ref">
+  <b>Quan, Y.</b> (2027, April 14–17). <em>When collapsing sparse categories conceals differential item functioning</em> [Paper presentation]. National Council on Measurement in Education Annual Meeting, Toronto, Canada.
+</p>
+
+<p class="apa-ref">
+  <b>Quan, Y.</b>, & Wang, C. (2027, April 14–17). <em>When LLM meets psychometrics: Integrating LLM confidence into Q-matrix validation in CDMs</em> [Paper presentation]. National Council on Measurement in Education Annual Meeting, Toronto, Canada.
+</p>
+
+<p class="apa-ref">
+  Ferguson, W., Shulkin, J., Husberger, J., & <b>Quan, Y.</b> (2027, April 14–17). <em>When probabilistic group membership fails to improve DIF detection</em> [Paper presentation]. National Council on Measurement in Education Annual Meeting, Toronto, Canada.
+</p>
+
 ### 2026
 
 <p class="apa-ref">

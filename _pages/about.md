@@ -1,6 +1,6 @@
 ---
 permalink: /
-excerpt: "Yale Quan develops methods for educational and psychological measurement, using statistical and machine learning tools."
+excerpt: "Yale Quan develops methods for psychological and educational measurement that integrate psychometrics and machine learning."
 author_profile: true
 redirect_from:
   - /about/
@@ -9,8 +9,8 @@ redirect_from:
 
 <div class="home">
 
-<h1 class="home-lead">I develop methods for educational and psychological measurement.</h1>
-<p class="home-lead__second">My research focuses on the development of statistical and machine learning tools to help tests and surveys measure fairly and accurately, even when data are limited.</p>
+<h1 class="home-lead">I develop methods for psychological and educational measurement that integrate psychometrics and machine learning.</h1>
+<p class="home-lead__second">My work helps tests and surveys measure people fairly and accurately, even when samples are small, groups are many, or data are incomplete.</p>
 
 <hr class="home-rule">
 

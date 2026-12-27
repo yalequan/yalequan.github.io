@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Yale Quan"
 title_separator          : "-"
 name                     : &name "Yale Quan"
-description              : &description "personal description"
+description              : &description "Yale Quan develops methods for psychological and educational measurement that integrate psychometrics and machine learning."
 url                      : https://yalequan.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "yalequan/yalequan.github.io"
@@ -82,7 +82,7 @@ analytics:
 author:
   name             : "Yale Quan"
   avatar           : "profile.jpg"
-  bio              : "Assistant Professor of Education, University of Southern Mississippi"
+  bio              : "Assistant Professor of Education, University of Southern Mississippi<br>Psychometrics and Machine Learning"
   location         : "Hattiesburg, MS"
   employer         :
   #pubmed          : 
